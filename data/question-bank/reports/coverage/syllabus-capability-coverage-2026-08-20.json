@@ -2,8 +2,8 @@
   "schema": "syllabus-capability-coverage/v1",
   "generated": "2026-08-19T18:46:36.123Z",
   "inputs": {
-    "questions": "/Users/kaizen/heytutor/data/question-bank/build/questions.all.jsonl",
-    "syllabus": "/Users/kaizen/heytutor/data/question-bank/build/question-syllabus.jsonl"
+    "questions": "./data/question-bank/build/questions.all.jsonl",
+    "syllabus": "./data/question-bank/build/question-syllabus.jsonl"
   },
   "totals": {
     "classified_rows": 5517,

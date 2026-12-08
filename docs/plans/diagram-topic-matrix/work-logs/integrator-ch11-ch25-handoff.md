@@ -1,12 +1,12 @@
 # Integrator handoff: chapters 11–25 / HEY-84 and HEY-85
 
-Reviewer: this session, Cursor `b10f1489-5216-4a2d-9b0a-9b2ca6f2de33`, acting as global integration owner because Kaizen assigned HEY-84 and HEY-85 here. Date: 2026-10-03. This file is the approval record. It accepts no topic row.
+Reviewer: this session, Cursor `b10f1489-5216-4a2d-9b0a-9b2ca6f2de33`, acting as global integration owner because the project maintainer assigned HEY-84 and HEY-85 here. Date: 2026-10-03. This file is the approval record. It accepts no topic row.
 
 Relay this path to HEY-83, HEY-84 and HEY-85:
 
-`/Users/kaizen/heytutor/docs/plans/diagram-topic-matrix/work-logs/integrator-ch11-ch25-handoff.md`
+`./docs/plans/diagram-topic-matrix/work-logs/integrator-ch11-ch25-handoff.md`
 
-Execution authority is the main checkout `/Users/kaizen/heytutor`. Do not replace it from the Drive snapshot or from an isolated worktree.
+Execution authority is the main checkout `./`. Do not replace it from the Drive snapshot or from an isolated worktree.
 
 ## Role
 
@@ -78,7 +78,7 @@ The files below were the allowed write. They are copied into main. Do not add an
 - `packages/scene-engine/scripts/verify/verify-matrix-array-operators.ts`
 - `docs/plans/diagram-topic-matrix/work-logs/CH-14a-HEY-84.md`
 
-Work in `/Users/kaizen/.capy/worktrees/jam_01M3Z0VA51QDZZD3E341V3VP3Q/heytutor`. Do not edit main’s shared files. Prerequisite code version: none beyond the style of existing geometry modules at `eec2d36`. Read `circleGeometry.ts` as style only.
+Work in `~/.capy/worktrees/jam_01M3Z0VA51QDZZD3E341V3VP3Q/heytutor`. Do not edit main’s shared files. Prerequisite code version: none beyond the style of existing geometry modules at `eec2d36`. Read `circleGeometry.ts` as style only.
 
 ## HEY-85: no packet approved
 
@@ -143,7 +143,7 @@ HEY-85 must not add `verify-ch23a-hey85.ts` or any other runtime file until a la
 
 1. A worker writes only its allowed files in its own worktree, then fills its own log from `TEMPLATE.md`. Proposed states are `integration_pending`, `verification_pending` or `blocked`. The worker does not write `accepted`, does not edit `topic-progress.csv`, `progress.md`, the root plan, or the Drive bundle, and does not commit.
 2. The log must include the exact command output, changed files, positive, edge, invalid, mutation and holdout cases, and unresolved variants. Offline checks do not close render, live reveal, persistence or replay.
-3. Kaizen relays the worktree paths here. This owner copies approved files into main and integrates shared seams one packet at a time.
+3. The project maintainer relays the worktree paths here. This owner copies approved files into main and integrates shared seams one packet at a time.
 4. This owner alone, after that review, may set `accepted`, recompute unique accepted IDs, and update `progress.md` plus the root plan’s live column. Historical baselines stay unchanged.
 5. Drive and the shared manifest are updated only after an accepted batch. This handoff is not that batch.
 

@@ -4,7 +4,6 @@ import Button from './ui/Button'
 import DitherHalo from './dither/DitherHalo'
 import Reveal from './Reveal'
 import SketchWallpaper from './sketch/SketchWallpaper'
-import { CAL_BOOKING_HREF } from '../lib/calHref'
 import { PLANS, type IndividualPlan } from '../lib/plans'
 import { TUTOR_LOGIN_HREF, tutorCreditsHref, tutorPlanHref } from '../lib/tutorAppHref'
 import { formatUpgradePrice, useUpgradeCatalog, type Currency, type UpgradePrice } from '../lib/useUpgradeCatalog'
@@ -81,7 +80,7 @@ export default function PricingSection() {
         <Reveal variant="fade" delay={160} className="mt-6 space-y-3 text-center">
           <p className="text-xs leading-relaxed text-brand-muted-dark">{currency === 'INR' && prices.plus ? 'INR equivalent of $29. ' : ''}The final amount is shown before payment. If you are 13–17, a parent or guardian completes paid checkout.</p>
           {failed ? <p role="status" className="text-xs text-brand-muted-dark">{currency === 'INR' ? 'We could not get a recent INR amount. Please try again shortly.' : 'Payment options will be confirmed when you sign in.'}</p> : null}
-          <p className="text-sm text-brand-muted-dark">Learning together at a coaching centre? <a className="text-sky-200 underline underline-offset-4" href={CAL_BOOKING_HREF} target="_blank" rel="noreferrer">Let’s talk.</a></p>
+          <p className="text-sm text-brand-muted-dark">Learning together at a coaching centre? <a className="text-sky-200 underline underline-offset-4" href="mailto:hi@accelute.co">Let’s talk.</a></p>
         </Reveal>
       </div>
     </section>

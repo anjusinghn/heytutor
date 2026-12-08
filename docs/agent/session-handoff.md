@@ -2,7 +2,7 @@
 
 Use this as the compact seed. Dated 28 Aug 2026. HEAD `5d7a5f1` on `origin/main`.
 
-Range: https://github.com/kaizen403/heytutor/compare/9b55517...5d7a5f1
+Range: `9b55517...5d7a5f1`
 
 ## Status
 

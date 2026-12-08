@@ -2,8 +2,8 @@
 
 ## Assignment and source contract
 
-- Worker: chemistry lane in this session. No separate human reviewer signed this packet. Do not read `accepted_by` as Rishi Vhavle.
-- Worktree: `/Users/kaizen/heytutor`. Atomic Structure stays 6/6 and Chemical Bonding stays 7/7. `/Users/kaizen/heytutor-claude-coord` was not edited. No commit, push, or merge.
+- Worker: chemistry lane in this session. No separate human reviewer signed this packet. Do not read `accepted_by` as the project maintainer.
+- Worktree: `./`. Atomic Structure stays 6/6 and Chemical Bonding stays 7/7. `~/heytutor-claude-coord` was not edited. No commit, push, or merge.
 - Packet: C-04a and C-04b. All six `chemistry|4` rows.
 - Frozen profile: `2026-10-02-topic-matrix-v1`; JEE Main 2026 Paper 1; JEE Advanced 2026; NEET 2026.
 - Owned files: `packages/scene-engine/src/chemistry/chemicalThermodynamics.ts` (new), `packages/scene-engine/src/chemistry/thermoGraphs.ts`, `packages/scene-engine/scripts/verify/verify-c04-chemical-thermodynamics.ts` (new). The bounded Atomic Structure review also touched `hydrogenicRadial.ts` and `verify-c02-atomic-structure.ts`. No shared physics solver, compiler, IR, persistence, replay, or presentation seam was edited.

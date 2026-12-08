@@ -2,8 +2,8 @@
 
 ## Assignment and source contract
 
-- Worker and integration owner: chemistry lane, same session that accepted Chemical Bonding. Accepted by Rishi Vhavle.
-- Worktree: `/Users/kaizen/heytutor`. Chemical Bonding stays on this baseline. The maths/physics checkout at `/Users/kaizen/heytutor-claude-coord` was not edited.
+- Worker and integration owner: chemistry lane, same session that accepted Chemical Bonding. Accepted by the project maintainer.
+- Worktree: `./`. Chemical Bonding stays on this baseline. The maths/physics checkout at `~/heytutor-claude-coord` was not edited.
 - Packet: C-02a, C-02b, C-02c. Exact topic IDs, all six `chemistry|2` rows.
 - Frozen profile: `2026-10-02-topic-matrix-v1`; JEE Main 2026 Paper 1; JEE Advanced 2026; NEET 2026.
 - Allowed paths: `packages/scene-engine/src/chemistry/atomicRadiation.ts`, `packages/scene-engine/src/chemistry/hydrogenicRadial.ts`, `packages/scene-engine/src/chemistry/orbitalBox.ts`, `packages/scene-engine/scripts/verify/verify-c02-atomic-structure.ts`. Bohr orbit and transition authorities were read, not edited. No shared compiler, IR, solver, family synthesis, persistence, replay, or presentation seam was rewritten.

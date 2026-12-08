@@ -2,7 +2,7 @@
   "schema": "chemistry-independent-new-review4-golds/v1",
   "frozenAtUtc": "2026-10-19T16:51:41.739609+00:00",
   "beforeAnyCurrentReview4CandidateOutputs": true,
-  "remoteReview": "/Users/kaizen/conductor/workspaces/heytutor/honolulu/.context/chem/coverage95/overnight-19-oct-v1/pr138-computational-constant-v1/REMOTE-REVIEW-BEFORE-DIRECTIVE.json",
+  "remoteReview": "~/conductor/workspaces/heytutor/honolulu/.context/chem/coverage95/overnight-19-oct-v1/pr138-computational-constant-v1/REMOTE-REVIEW-BEFORE-DIRECTIVE.json",
   "remoteReviewSha256": "da2948cf5f29ad274d5025f2941c9630da68403ae66983f76604b5a402ecd792",
   "rows": [
     {

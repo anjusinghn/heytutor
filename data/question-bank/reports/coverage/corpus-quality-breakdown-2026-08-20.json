@@ -7,9 +7,9 @@
   },
   "generated_at": "2026-08-19T18:41:14.732090Z",
   "inputs": {
-    "manifest": "/Users/kaizen/heytutor/data/question-bank/manifest.jsonl",
-    "questions": "/Users/kaizen/heytutor/data/question-bank/build/questions.all.jsonl",
-    "syllabus": "/Users/kaizen/heytutor/data/question-bank/build/question-syllabus.jsonl"
+    "manifest": "./data/question-bank/manifest.jsonl",
+    "questions": "./data/question-bank/build/questions.all.jsonl",
+    "syllabus": "./data/question-bank/build/question-syllabus.jsonl"
   },
   "needs_review_reason_by_subject": {
     "Mathematics": {

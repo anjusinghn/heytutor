@@ -2,8 +2,8 @@
   "schema": "planner-ambiguous-residual/v1",
   "generated": "2026-08-19T18:12:01.143Z",
   "inputs": {
-    "questions": "/Users/kaizen/heytutor/data/question-bank/build/questions.all.jsonl",
-    "syllabus": "/Users/kaizen/heytutor/data/question-bank/build/question-syllabus.jsonl"
+    "questions": "./data/question-bank/build/questions.all.jsonl",
+    "syllabus": "./data/question-bank/build/question-syllabus.jsonl"
   },
   "totals": {
     "measured_diagram_worthy": 1410,

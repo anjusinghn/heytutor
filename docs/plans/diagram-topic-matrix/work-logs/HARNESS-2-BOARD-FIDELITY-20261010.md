@@ -1,6 +1,6 @@
 # Harness 2 board fidelity — completed measurement
 
-[PR #135](https://github.com/kaizen403/heytutor/pull/135) preserves completed engine-owned reveals, captured work typography and independent lesson page boundaries. All **23 accepted lessons** now have the same frozen compiled reference, lesson-end board and actual saved/reloaded/reopened board measured BEFORE and AFTER. The PR remains open and unmerged; no production changes or accepted topic count changes were made.
+Upstream PR #135 preserves completed engine-owned reveals, captured work typography and independent lesson page boundaries. All **23 accepted lessons** now have the same frozen compiled reference, lesson-end board and actual saved/reloaded/reopened board measured BEFORE and AFTER. The PR remains open and unmerged; no production changes or accepted topic count changes were made.
 
 ## Results
 

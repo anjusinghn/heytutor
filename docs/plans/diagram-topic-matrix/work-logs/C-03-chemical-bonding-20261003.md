@@ -3,7 +3,7 @@
 ## Assignment and source contract
 
 - Worker and integration owner: chemistry unit-3 worker. Acceptance was recorded on the ledger only after each of the seven rows had its own saved lesson, reopen and replay.
-- Worktree/base revision and date: `/Users/kaizen/heytutor` at `613b417e` (2026-10-03). Chemistry modules under `packages/scene-engine/src/chemistry/` were clean against that revision before this packet. Other dirty maths/physics files in the same checkout were not used as a chemistry baseline and were not edited.
+- Worktree/base revision and date: `./` at `613b417e` (2026-10-03). Chemistry modules under `packages/scene-engine/src/chemistry/` were clean against that revision before this packet. Other dirty maths/physics files in the same checkout were not used as a chemistry baseline and were not edited.
 - Packet, exact topic IDs and selected exam/year: Chemical Bonding and Molecular Structure, all seven `chemistry|3|…` rows. Exams: JEE Main 2026 Paper 1, JEE Advanced 2026, NEET 2026.
 - Frozen evaluation/source version: `2026-10-02-topic-matrix-v1`. Official baseline cited by the matrix: 2026 publications checked on 2 October 2026. JEE Main is Paper 1 only.
 - Accepted dependencies and allowed paths: S0 is this frozen profile. S4 is the structural-chemistry seam already used by the chemistry families. C-02b (Atomic Structure) and C-09b (ionic radii) stay unaccepted outside this chapter. C-02b is a syllabus prerequisite of hybridisation, not an open diagram variant of this packet. No new family id and no edit to family registration.
@@ -79,7 +79,7 @@ SHA-256:
 - `bondingFigures.ts` `1f4ffb4e36f2dc3fdfb2cdfb7242b332f2679de79e37a202e1cd6018dd508175`
 - `verify-c03-chemical-bonding.ts` `a991e9c5fae9373bcf3880d07a798cbc6c6d0dd08af2400a74f45ea095e6e857`
 
-`node_modules` realpath is `/Users/kaizen/heytutor/packages/scene-engine/node_modules` (not a symlink). Gates ran with `tsx` on source. Shared `dist/` was not cleaned.
+`node_modules` realpath is `./packages/scene-engine/node_modules` (not a symlink). Gates ran with `tsx` on source. Shared `dist/` was not cleaned.
 
 Commands, from `packages/scene-engine`, all exit 0:
 
@@ -163,6 +163,6 @@ Publication: uncommitted. No commit, push or PR.
 
 ## Integration-owner disposition
 
-Reviewed against the frozen seven rows on 2026-10-04. All seven `chemistry|3|` rows are accepted. Remaining variants are none. `accepted_by` is Rishi Vhavle. VSEPR `accepted_at` stays 2026-10-03T21:53:43Z. The other six are 2026-10-04T00:13:58Z. Chapter counter moves from 1/7 to 7/7.
+Reviewed against the frozen seven rows on 2026-10-04. All seven `chemistry|3|` rows are accepted. Remaining variants are none. `accepted_by` is the project maintainer. VSEPR `accepted_at` stays 2026-10-03T21:53:43Z. The other six are 2026-10-04T00:13:58Z. Chapter counter moves from 1/7 to 7/7.
 
 Source-quality exclusions stay in this log and are not counted as accepted diagram results: no ionic-radius table, no unclosed numeric Born-Haber ladder, no heteronuclear MO obligation, no acetic-acid dimer, and text-only when a bond-parameter stem states no species and no length. C-02b stays unaccepted. Do not start another chapter from this packet.

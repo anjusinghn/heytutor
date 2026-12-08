@@ -4,7 +4,7 @@ These are shared pipeline failures. They are not defects of one chemistry topic,
 
 ## Stored scene labels never reach the restored board
 
-Recorded in `docs/plans/diagram-topic-matrix/work-logs/C-08-kinetics-20261006.md` on `kaizen403/d622635b-chem-diagram` (`dd7570f8`).
+Recorded in `docs/plans/diagram-topic-matrix/work-logs/C-08-kinetics-20261006.md` on the upstream chemistry branch (`dd7570f8`).
 
 A controlled fixture saved kinetics turns whose stored `sceneDocument` contained the required labels and family `chem_kinetics`. The restored paper did not show those labels. Persistence keeps LABEL ink only when the reveal cue names it. The no-key mock does not name it, so the saved segments keep the mock handwriting and drop the figure labels. Replay can still return to an enabled Replay control, which does not prove the labels were drawn.
 

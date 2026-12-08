@@ -3,7 +3,7 @@
 ## Assignment and source contract
 
 - Worker and integration owner: integration owner (this session). No packet worker has edited shared seams yet.
-- Worktree/base revision and date: `/Users/kaizen/heytutor` at `eec2d36` (main), 2026-10-03. Uncommitted local edits preserved: `AGENTS.md` coverage pointer, root plan delegation text, planner prompt measurement-limit lines, untracked matrix, and untracked `verify-distributed-fields-operators.ts` (imports a missing module; left untouched).
+- Worktree/base revision and date: `./` at `eec2d36` (main), 2026-10-03. Uncommitted local edits preserved: `AGENTS.md` coverage pointer, root plan delegation text, planner prompt measurement-limit lines, untracked matrix, and untracked `verify-distributed-fields-operators.ts` (imports a missing module; left untouched).
 - Frozen evaluation/source version: `2026-10-02-topic-matrix-v1`.
 - Exams: JEE Main 2026 Paper 1 (J-PDF), JEE Advanced 2026 (A-PDF), NEET-UG 2026 (N-PDF), as cited by the topic matrix. Mathematics is `not_applicable` for NEET. Supplemental and application tags stay visible and are not relabelled as listed headings.
 - Taxonomy checksum: `2d2a65ff89f4ce6aae9016c3a607dfb3d1f06a259a2313d1cf47db07a51a7510` (`data/question-bank/syllabus-taxonomy.json`). Matches the matrix index. The taxonomy file is not modified.
@@ -48,7 +48,7 @@ These will be edited only after worker modules exist, and only by this session:
 
 ## Baseline
 
-Rerun on 2026-10-03 from `/Users/kaizen/heytutor`, all exit 0:
+Rerun on 2026-10-03 from `./`, all exit 0:
 
 - `verify-affine-operators.ts`: 112 checks
 - `verify-circle-operators.ts`: 580 checks

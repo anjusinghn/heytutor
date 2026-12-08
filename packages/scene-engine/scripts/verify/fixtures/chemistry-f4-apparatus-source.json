@@ -11,7 +11,7 @@
       "wavelengthNm": 0.1,
       "voltageV": 150.5529
     },
-    "provenance": "/Users/kaizen/conductor/workspaces/heytutor/honolulu/.context/chem/coverage95/overnight-19-oct-v1/qa138-main-integration-v1/NEW-WRONG3-RAW-TRACE/after-davisson-q1.json"
+    "provenance": "~/conductor/workspaces/heytutor/honolulu/.context/chem/coverage95/overnight-19-oct-v1/qa138-main-integration-v1/NEW-WRONG3-RAW-TRACE/after-davisson-q1.json"
   },
   {
     "id": "closed-crystal-q2",
@@ -26,7 +26,7 @@
       "voltageV": 55.33436449400511,
       "secondOrderPossible": false
     },
-    "provenance": "/Users/kaizen/conductor/workspaces/heytutor/honolulu/.context/chem/coverage95/overnight-19-oct-v1/qa138-main-integration-v1/NEW-WRONG3-RAW-TRACE/after-davisson-q2.json"
+    "provenance": "~/conductor/workspaces/heytutor/honolulu/.context/chem/coverage95/overnight-19-oct-v1/qa138-main-integration-v1/NEW-WRONG3-RAW-TRACE/after-davisson-q2.json"
   },
   {
     "id": "closed-missing-topology-kirchhoff",
@@ -38,7 +38,7 @@
     "scientificGold": {
       "reason": "No circuit figure, nodes, component roster or connections are supplied. A current-calculation request cannot license invented topology."
     },
-    "provenance": "/Users/kaizen/conductor/workspaces/heytutor/honolulu/.context/chem/coverage95/overnight-19-oct-v1/pr138-availability-repair-v1/runtime-c6b3271c-v1/candidate/complete449/0439.json"
+    "provenance": "~/conductor/workspaces/heytutor/honolulu/.context/chem/coverage95/overnight-19-oct-v1/pr138-availability-repair-v1/runtime-c6b3271c-v1/candidate/complete449/0439.json"
   },
   {
     "id": "positive-single-aperture",

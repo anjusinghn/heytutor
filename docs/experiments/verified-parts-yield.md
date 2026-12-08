@@ -333,7 +333,7 @@ review; it must not be used for launch approval.
 
 ### Stock numbers and next coverage work
 
-[PR #201](https://github.com/kaizen403/heytutor/pull/201) isolates the archetype
+Upstream PR #201 isolates the archetype
 stock-number and photoelectric unit/source-binding fixes from this default-off
 experiment. Its validation is reported on that PR; its changes are not included
 in the 1,789-row yield replay.

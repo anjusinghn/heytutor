@@ -3,7 +3,7 @@
   "config": {
     "max_file_bytes": 33554432,
     "max_total_bytes": 536870912,
-    "staging_dir": "/home/kaizen/heytutor/data/question-bank/staging/nta-jee-main",
+    "staging_dir": "./data/question-bank/staging/nta-jee-main",
     "timeout_seconds": 30.0
   },
   "dry_run": true,
@@ -1607,7 +1607,7 @@
   ],
   "inventory_observed_at": "2026-08-10T19:42:34.265730Z",
   "inventory_report_filename_date": "2026-08-10",
-  "inventory_report_path": "/home/kaizen/heytutor/data/question-bank/reports/nta-jee-main-coverage-2026-08-10.json",
+  "inventory_report_path": "./data/question-bank/reports/nta-jee-main-coverage-2026-08-10.json",
   "missing_schedule_keys": [
     {
       "alternate_source_urls": [],
@@ -15662,7 +15662,7 @@
   ],
   "quarantined_candidates": [],
   "schedule_as_of": "2026-08-10",
-  "schedule_path": "/home/kaizen/heytutor/data/question-bank/nta-jee-main-official-schedule.json",
+  "schedule_path": "./data/question-bank/nta-jee-main-official-schedule.json",
   "schema_version": "nta-jee-main-acquisition-report/v1",
   "summary": {
     "canonical_candidates": 0,

@@ -161,12 +161,13 @@ Persisted turn failures use a bounded durable Sentry queue. See
 [failed-turn events and owner alert setup](failed-turn-sentry.md) for the release
 setting, historical backfill and the two alert rules.
 
-Because `setup-vm.sh` and `deploy.sh` `source` `.env.production`, keep it
+Use the trusted production repository URL for `PRODUCTION_REPO_URL`. Because
+`setup-vm.sh` and `deploy.sh` `source` `.env.production`, keep it
 shell-compatible: quote values that contain `#`, spaces, or other
 shell-significant characters.
 
 ```bash
-sudo ./deploy/aws/setup-vm.sh app.accelute.co https://github.com/kaizen403/heytutor.git
+sudo ./deploy/aws/setup-vm.sh app.accelute.co "${PRODUCTION_REPO_URL:?Set the trusted production repository URL}"
 ```
 
 `setup-vm.sh` installs Node 24 LTS, pnpm, Caddy 2.10 or newer, AWS CLI,
@@ -240,7 +241,8 @@ Repository or `production` environment variables:
 Before enabling the production workflow, provision and verify:
 
 - GitHub OIDC trust with audience `sts.amazonaws.com` and exact subject
-  `repo:kaizen403/heytutor:environment:production`. Restrict the production
+  `repo:<production-owner>/heytutor:environment:production` using the owner
+  configured in AWS. Restrict the production
   environment to the `dev` and `main` branches.
 - The deployment role may send commands only to `AcceluteDeploy` on the one
   production instance, and may read that command's status. It must not update

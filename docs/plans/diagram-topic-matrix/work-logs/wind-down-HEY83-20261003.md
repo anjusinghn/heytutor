@@ -12,7 +12,7 @@ HEY-80/85; HEY-87 was also notified. HEY-83 stopped all 24 child agents. Each
 programme parent is responsible for freezing and stopping its own tree. Runtime
 and source inventories distinguish confirmed quiescence from a missing response.
 
-Original MAIN: `/Users/kaizen/heytutor`, branch `main`,
+Original MAIN: `./`, branch `main`,
 HEAD `613b417e530ce84a299d16057532d615af60e2f1`, empty staging at capture.
 The capture contains 34 modified tracked paths and 131 backed-up changed/new
 files across 91 short-status entries; directory entries and files are different
@@ -20,7 +20,7 @@ grains. Seventeen programme worktrees were backed up. Original scratch files
 were hashed in place; dependencies/generated outputs/secret-named files were
 excluded from the export. Nothing was reset, cleaned, reverted or overwritten.
 
-Local consolidation is isolated at `/Users/kaizen/heytutor-claude-handoff` on
+Local consolidation is isolated at `~/heytutor-claude-handoff` on
 `handoff/diagram-coverage-20261003`, based on the MAIN commit above. Its active
 code is the capture-time MAIN state, including pre-existing chemistry work.
 Private/unreviewed changes are preserved as named pending layers, not silently
